@@ -1,21 +1,23 @@
 <p align="center"><a href="https://www.linkedin.com/in/sxavierm/"><img width="100%" src="assets/banner.svg" alt="Marcelo Xavier — Arquiteto de Dados, Engenheiro de Dados e DBA"></a></p>
 
-<p align="center"><a href="#projetos">Projetos</a> · <a href="https://www.linkedin.com/in/sxavierm/">LinkedIn</a> · <a href="https://www.linkedin.com/company/aletheiatechbr/">Aletheia Tech</a> · <a href="mailto:mxaviers@outlook.com.br">Contato</a></p>
+<p align="center"><a href="#projetos">Projetos</a> · <a href="https://www.linkedin.com/in/sxavierm/">LinkedIn</a> · <a href="https://www.linkedin.com/company/aletheiatechbr/">Aletheia Tech</a></p>
 
 ## Sobre mim
 
-Sou Marcelo Xavier, de Brasília. Trabalho como **Arquiteto de Dados na THS**, em projeto para o Sebrae Nacional, e sou fundador da **Aletheia Tech**.
+Sou Marcelo Xavier, de Brasília. Trabalho na equipe de **arquitetura de dados da THS**, em projeto para o Sebrae Nacional, e sou fundador da **Aletheia Tech**.
 
 Gosto de investigar o caminho de um número. Quando o total de um painel diverge do sistema de origem, acompanho a consulta, a carga e a regra de negócio até encontrar onde os resultados se separam. Essa forma de trabalhar vem da minha experiência tanto na administração de bancos críticos quanto na construção de plataformas analíticas.
 
 <details>
 <summary>Read in English</summary>
 
-I’m a Brasília-based data architect at THS working on a project for Sebrae Nacional. I also founded Aletheia Tech. My background spans database administration, data engineering and business intelligence. I trace discrepancies from dashboards back to source systems and help teams automate data pipelines and improve database performance.
+I’m based in Brasília and part of the data architecture team at THS working on a project for Sebrae Nacional. I also founded Aletheia Tech. My background spans database administration, data engineering and business intelligence. I trace discrepancies from dashboards back to source systems and help teams automate data pipelines and improve database performance.
 
 </details>
 
 ## Tecnologias
+
+![PostgreSQL, SQL Server, Oracle, MySQL, MongoDB, Python, Airflow, pandas, Google Cloud, Azure, BigQuery e Power BI](assets/tecnologias.svg)
 
 | Área | Ferramentas |
 | --- | --- |
@@ -48,4 +50,4 @@ Colaboro com a equipe na evolução da plataforma de gestão da igreja, com foco
 
 ## Contato
 
-Sua equipe precisa integrar sistemas, revisar um banco lento ou automatizar relatórios? [Conte sobre o projeto por e-mail](mailto:mxaviers@outlook.com.br) ou [fale comigo no LinkedIn](https://www.linkedin.com/in/sxavierm/).
+Sua equipe precisa integrar sistemas, revisar um banco lento ou automatizar relatórios? [Fale comigo no LinkedIn](https://www.linkedin.com/in/sxavierm/).
