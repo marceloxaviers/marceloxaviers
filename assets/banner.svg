@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" role="img" aria-label="Marcelo Xavier | Arquiteto de Dados, Engenheiro de Dados e DBA">
+<defs><linearGradient id="bg"><stop stop-color="#081c3d"/><stop offset="1" stop-color="#073b76"/></linearGradient></defs>
+<rect width="1000" height="250" rx="20" fill="url(#bg)"/>
+<g fill="none" stroke="#48d6ff" stroke-width="3"><path d="M727 52h47l70 73h78M727 198h47l70-73M725 125h119M845 125l54-73h42M845 125l54 73h42" opacity=".7"/>
+<g fill="#08244b"><circle cx="727" cy="52" r="9"/><circle cx="727" cy="125" r="9"/><circle cx="727" cy="198" r="9"/><circle cx="941" cy="52" r="9"/><circle cx="922" cy="125" r="9"/><circle cx="941" cy="198" r="9"/><circle cx="844" cy="125" r="23"/><circle fill="#48d6ff" cx="844" cy="125" r="8"/></g></g>
+<g font-family="Arial,sans-serif"><text x="48" y="58" fill="#69ddff" font-size="17" letter-spacing="4">ALETHEIA TECH  /  BRASÍLIA</text><text x="44" y="132" font-size="63" font-weight="bold" fill="white">Marcelo Xavier</text><text x="48" y="188" font-size="25" fill="#d4e8ff">Arquiteto de Dados · Engenheiro de Dados · DBA</text></g></svg>
