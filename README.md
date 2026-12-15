@@ -6,7 +6,7 @@
 
 Sou **Marcelo Xavier**, moro em Brasília e trabalho como **engenheiro de dados** na equipe de arquitetura de dados da **THS Tecnologia**, em um projeto para o **Sebrae Nacional**. Também sou fundador da **Aletheia Tech**, onde ajudo empresas a integrar sistemas, automatizar processos e melhorar o desempenho de bancos de dados.
 
-Minha trajetória reúne administração de bancos de dados, engenharia de dados e Business Intelligence. Na Caixa Econômica Federal, atuei como DBA em ambientes críticos que sustentam operações de Pix, cartões e habitação. Hoje, no Sebrae Nacional, trabalho na construção de um Data Warehouse no Google Cloud, integrando fontes relacionais e NoSQL com BigQuery e Dataflow.
+Minha trajetória reúne administração de bancos de dados, engenharia de dados e Business Intelligence. De maio de 2023 a outubro de 2026, atuei como **DBA Sênior na Global Hitss**, em projeto para a Caixa Econômica Federal. Administrei ambientes críticos que sustentam operações de Pix, cartões e habitação. Hoje, no Sebrae Nacional, trabalho na construção de um Data Warehouse no Google Cloud, integrando fontes relacionais e NoSQL com BigQuery e Dataflow.
 
 Essa experiência me permite acompanhar os dados desde os sistemas de origem até os indicadores usados pela gestão. Quando dois relatórios apresentam totais diferentes, reviso as consultas SQL e as transformações aplicadas durante a carga. Depois, valido com as áreas de negócio quais registros devem entrar no cálculo e documento a regra para que a equipe possa conferir o resultado.
 
@@ -27,6 +27,16 @@ I’m based in Brasília and part of the data architecture team at THS working o
 | Engenharia | Python, SQL, Airflow, Pentaho PDI, SSIS |
 | Bancos de dados | PostgreSQL, Oracle, SQL Server, Sybase ASE, MongoDB |
 | Análise e BI | Power BI, Qlik Sense, SSAS, modelagem dimensional |
+
+## Experiência recente
+
+| Período | Cargo | Empresa e projeto |
+| --- | --- | --- |
+| ago. 2026 – atual | Fundador | Aletheia Tech Brazil |
+| fev. 2026 – atual | Engenheiro de Dados | THS Tecnologia · Sebrae Nacional |
+| mai. 2023 – out. 2026 | DBA Sênior | Global Hitss · Caixa Econômica Federal |
+| fev. 2024 – fev. 2026 | Engenheiro de Dados | Qualificar TI · Sebrae Nacional |
+| jan. 2022 – jan. 2024 | Cientista de Dados | Serpro · Receita Federal e Incra |
 
 ## Projetos
 
