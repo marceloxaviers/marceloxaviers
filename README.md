@@ -4,9 +4,11 @@
 
 ## Sobre mim
 
-Sou Marcelo Xavier, de Brasília. Trabalho na equipe de **arquitetura de dados da THS**, em projeto para o Sebrae Nacional, e sou fundador da **Aletheia Tech**.
+Sou **Marcelo Xavier**, moro em Brasília e trabalho como **engenheiro de dados** na equipe de arquitetura de dados da **THS Tecnologia**, em um projeto para o **Sebrae Nacional**. Também sou fundador da **Aletheia Tech**, onde ajudo empresas a integrar sistemas, automatizar processos e melhorar o desempenho de bancos de dados.
 
-Gosto de investigar o caminho de um número. Quando o total de um painel diverge do sistema de origem, acompanho a consulta, a carga e a regra de negócio até encontrar onde os resultados se separam. Essa forma de trabalhar vem da minha experiência tanto na administração de bancos críticos quanto na construção de plataformas analíticas.
+Minha trajetória reúne administração de bancos de dados, engenharia de dados e Business Intelligence. Na Caixa Econômica Federal, atuei como DBA em ambientes críticos que sustentam operações de Pix, cartões e habitação. Hoje, no Sebrae Nacional, trabalho na construção de um Data Warehouse no Google Cloud, integrando fontes relacionais e NoSQL com BigQuery e Dataflow.
+
+Essa experiência me permite acompanhar os dados desde os sistemas de origem até os indicadores usados pela gestão. Quando dois relatórios apresentam totais diferentes, reviso as consultas SQL e as transformações aplicadas durante a carga. Depois, valido com as áreas de negócio quais registros devem entrar no cálculo e documento a regra para que a equipe possa conferir o resultado.
 
 <details>
 <summary>Read in English</summary>
